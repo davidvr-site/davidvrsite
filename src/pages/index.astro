@@ -23,6 +23,11 @@ const description = "Welcome to DavidVR's website!";
       </nav>
     </header>
 
+    <aside class="announcement" aria-label="Announcement">
+      <span><strong>Announcement</strong> · My PBX is now available.</span>
+      <a href="https://sip.davidvrsite.com">Visit my PBX →</a>
+    </aside>
+
     <main>
       <section class="hero">
         <p class="eyebrow">Welcome to my website</p>
@@ -32,7 +37,7 @@ const description = "Welcome to DavidVR's website!";
           <a class="button primary" href="mailto:davidvr@davidvrsite.com">Email me</a>
           <a class="button" href="/about">About me</a>
           <a class="button" href="https://info.davidvrsite.com">Visit Info Website</a>
-          <a class="button" href="https://sip.davidvrsite.com">Visit SIP</a>
+          <a class="button" href="https://sip.davidvrsite.com">Visit my PBX</a>
         </div>
       </section>
 
@@ -65,6 +70,9 @@ const description = "Welcome to DavidVR's website!";
   nav a, article a { color: #315ee7; text-decoration: none; font-weight: 600; }
   nav a { display: inline-flex; align-items: center; min-height: 36px; line-height: 1; }
   nav .contact-link { color: white; background: #315ee7; padding: 0 12px; border-radius: 8px; }
+  .announcement { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 16px; padding: 12px 20px; background: #e8efff; color: #172f77; text-align: center; }
+  .announcement a { color: #234ac0; font-weight: 700; text-underline-offset: 3px; }
+  .announcement a:focus-visible { outline: 3px solid #8ca8ff; outline-offset: 3px; }
   .hero { max-width: 900px; margin: 0 auto; padding: 110px 24px 80px; text-align: center; }
   .eyebrow { color: #315ee7; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
   h1 { font-size: clamp(3rem, 9vw, 6rem); line-height: .95; margin: 15px 0 25px; }
